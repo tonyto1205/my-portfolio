@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      ↑
+    </button>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <a href="#top">Your Name</a>
+        </div>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="section hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="hero-kicker">Portfolio</p>
+            <h1 id="hero-title">Your Name</h1>
+            <p class="hero-subtitle">Front-End Developer / Designer</p>
+            <p class="hero-description">
+              A short one-line introduction about who you are, what you do, and
+              what kind of opportunities you are looking for.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary">View My Work</a>
+              <a href="#contact" class="btn ghost">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="avatar-placeholder" aria-hidden="true"></div>
+            <p class="hero-note">
+              Replace this with your photo or illustration later.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <div class="section-divider"></div>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                This is where you briefly introduce yourself — your background,
+                what you are passionate about, and what you are focusing on
+                right now.
+              </p>
+              <p>
+                You can mention your experience, study, or personal projects,
+                and what kind of roles or collaborations you are seeking.
+              </p>
+            </div>
+            <div class="about-meta">
+              <ul>
+                <li><span>Location:</span> Your City</li>
+                <li><span>Role:</span> Front-End Developer</li>
+                <li><span>Open to:</span> Freelance / Full-time / Internship</li>
+              </ul>
+              <a href="assets/docs/your-resume.pdf" class="btn small" target="_blank" rel="noopener">
+                Download Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <h2 id="skills-title" class="section-title">Skills</h2>
+          <div class="section-divider"></div>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Responsive Design</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <div class="tag-list">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Tools</h3>
+              <div class="tag-list">
+                <span class="tag">Git & GitHub</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Others</h3>
+              <div class="tag-list">
+                <span class="tag">UI Design Basics</span>
+                <span class="tag">Agile Workflow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <div class="section-divider"></div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-image-placeholder"></div>
+              <div class="project-content">
+                <h3>Project One</h3>
+                <p class="project-description">
+                  Short description of what this project does and what problem it solves.
+                </p>
+                <p class="project-tech">HTML · CSS · JavaScript</p>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                  <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image-placeholder"></div>
+              <div class="project-content">
+                <h3>Project Two</h3>
+                <p class="project-description">
+                  Another project highlight. Describe your role and the key features.
+                </p>
+                <p class="project-tech">React · API Integration</p>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                  <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image-placeholder"></div>
+              <div class="project-content">
+                <h3>Project Three</h3>
+                <p class="project-description">
+                  Highlight a project that best represents your strengths or interests.
+                </p>
+                <p class="project-tech">Design · Prototyping</p>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Case Study</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <div class="section-divider"></div>
+          <div class="contact-grid">
+            <p>
+              Interested in working together or just want to say hi?
+              Feel free to reach out through any of the channels below.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span>Email:</span>
+                <a href="mailto:you@example.com">you@example.com</a>
+              </li>
+              <li>
+                <span>GitHub:</span>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener">
+                  github.com/your-username
+                </a>
+              </li>
+              <li>
+                <span>LinkedIn:</span>
+                <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">
+                  linkedin.com/in/your-username
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="currentYear"></span> Your Name. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
+
